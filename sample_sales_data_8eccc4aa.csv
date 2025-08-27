@@ -1,0 +1,51 @@
+sale_date,product_id,product_category,quantity,unit_price,total_price,customer_id,region,source
+2025-08-19,PROD1832,Books,1,17.85,17.85,CUST86246,Europe,online
+2025-08-13,PROD4868,Automotive,1,281.73,281.73,CUST76350,France,partner
+2025-08-14,PROD9425,Sports & Outdoors,5,108.96,544.8,CUST80321,North America,partner
+2025-08-14,PROD4945,Toys & Games,4,121.72,486.88,CUST62117,Latin America,mobile_app
+2025-08-11,PROD9613,Automotive,3,126.11,378.33,CUST25392,Australia,store
+2025-08-11,PROD6458,Toys & Games,5,154.28,771.4,CUST48482,United States,online
+2025-07-31,PROD1794,Automotive,3,274.86,824.58,CUST81616,Europe,partner
+2025-08-04,PROD4650,Office Supplies,3,32.79,98.37,CUST65082,United States,store
+2025-08-15,PROD2000,Automotive,1,277.58,277.58,CUST35302,United States,online
+2025-08-16,PROD6258,Toys & Games,5,137.75,688.75,CUST22597,Canada,partner
+2025-08-20,PROD6877,Books,1,14.42,14.42,CUST97177,Europe,mobile_app
+2025-08-21,PROD7499,Toys & Games,4,113.08,452.32,CUST55177,Canada,partner
+2025-08-05,PROD4526,Automotive,5,81.18,405.9,CUST35405,United States,phone
+2025-08-19,PROD6895,Sports & Outdoors,1,64.97,64.97,CUST13855,Japan,partner
+2025-08-22,PROD1154,Office Supplies,3,100.54,301.62,CUST15665,Japan,partner
+2025-08-04,PROD4664,Clothing,2,149.24,298.48,CUST14299,United Kingdom,phone
+2025-08-05,PROD9205,Home & Garden,4,40.1,160.4,CUST58101,France,online
+2025-08-23,PROD5645,Clothing,4,61.26,245.04,CUST60151,Asia Pacific,phone
+2025-08-14,PROD1225,Health & Beauty,2,90.78,181.56,CUST56054,Europe,mobile_app
+2025-08-16,PROD6057,Toys & Games,3,260.68,782.04,CUST13822,Latin America,store
+2025-08-06,PROD7984,Clothing,3,169.18,507.54,CUST23349,Australia,online
+2025-08-08,PROD2351,Home & Garden,1,76.5,76.5,CUST96629,Australia,partner
+2025-08-21,PROD7082,Automotive,1,92.38,92.38,CUST23275,North America,store
+2025-08-19,PROD8877,Toys & Games,4,244.11,976.44,CUST63504,United Kingdom,mobile_app
+2025-08-04,PROD9738,Home & Garden,5,287.72,1438.6,CUST57664,Australia,phone
+2025-08-26,PROD6766,Electronics,1,260.92,260.92,CUST84823,United Kingdom,store
+2025-08-07,PROD8803,Books,2,18.77,37.54,CUST26600,Middle East & Africa,phone
+2025-08-02,PROD5231,Food & Beverages,1,167.91,167.91,CUST62287,Australia,phone
+2025-08-23,PROD3172,Health & Beauty,2,145.27,290.54,CUST31710,North America,mobile_app
+2025-08-22,PROD2211,Toys & Games,2,209.42,418.84,CUST30602,Canada,phone
+2025-08-23,PROD4034,Toys & Games,5,40.08,200.4,CUST83394,Europe,partner
+2025-08-04,PROD3205,Automotive,5,106.79,533.95,CUST83377,United States,mobile_app
+2025-08-06,PROD2636,Electronics,4,353.02,1412.08,CUST12707,North America,store
+2025-07-30,PROD2946,Sports & Outdoors,5,175.51,877.55,CUST85323,Canada,partner
+2025-08-17,PROD9295,Food & Beverages,5,132.1,660.5,CUST32673,Middle East & Africa,store
+2025-08-22,PROD4390,Health & Beauty,1,163.87,163.87,CUST36875,United Kingdom,store
+2025-08-20,PROD5069,Automotive,5,220.66,1103.3,CUST84705,North America,online
+2025-08-01,PROD2787,Food & Beverages,2,254.48,508.96,CUST33217,Asia Pacific,partner
+2025-08-19,PROD9978,Food & Beverages,2,286.51,573.02,CUST44490,France,store
+2025-08-03,PROD1091,Automotive,3,22.78,68.34,CUST58789,Japan,store
+2025-08-21,PROD8151,Books,1,27.31,27.31,CUST91215,Middle East & Africa,store
+2025-07-29,PROD8462,Books,4,14.05,56.2,CUST52685,Europe,mobile_app
+2025-08-20,PROD7456,Office Supplies,5,54.02,270.1,CUST69904,Asia Pacific,partner
+2025-08-03,PROD4360,Electronics,4,513.64,2054.56,CUST84218,Asia Pacific,store
+2025-08-24,PROD9083,Food & Beverages,4,165.16,660.64,CUST99488,United Kingdom,online
+2025-08-23,PROD2787,Books,2,31.1,62.2,CUST86191,Europe,online
+2025-08-20,PROD3320,Sports & Outdoors,1,54.23,54.23,CUST54863,Asia Pacific,partner
+2025-08-16,PROD1888,Health & Beauty,5,213.01,1065.05,CUST50043,Japan,online
+2025-08-06,PROD9091,Toys & Games,3,255.46,766.38,CUST58349,Europe,online
+2025-08-19,PROD6086,Books,5,20.46,102.3,CUST93875,United Kingdom,online

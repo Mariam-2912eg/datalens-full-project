@@ -1,0 +1,82 @@
+[
+  {
+    "tenant_id": "2630391c-a021-488b-a2f0-08639c121895",
+    "name": "Cloud Solutions 1",
+    "slug": "cloud-solutions-1",
+    "status": "active",
+    "created_at": "2025-06-03T16:53:53.380306",
+    "billing_plan": "Free"
+  },
+  {
+    "tenant_id": "8a355362-617c-49cb-a203-550dbc6bef5a",
+    "name": "Innovate Systems 2",
+    "slug": "innovate-systems-2",
+    "status": "active",
+    "created_at": "2025-03-11T16:53:53.380306",
+    "billing_plan": "Free"
+  },
+  {
+    "tenant_id": "ecc3d977-8ad3-4812-87d5-ece11642b993",
+    "name": "TechCorp Solutions 3",
+    "slug": "techcorp-solutions-3",
+    "status": "active",
+    "created_at": "2024-11-15T16:53:53.380306",
+    "billing_plan": "Premium"
+  },
+  {
+    "tenant_id": "a3059667-5dad-4057-8368-0904f280ce25",
+    "name": "Innovate Systems 4",
+    "slug": "innovate-systems-4",
+    "status": "inactive",
+    "created_at": "2024-12-15T16:53:53.380306",
+    "billing_plan": "Standard"
+  },
+  {
+    "tenant_id": "7ed6a2cd-13e4-4905-8504-a2d7ba9153ef",
+    "name": "Innovate Systems 5",
+    "slug": "innovate-systems-5",
+    "status": "active",
+    "created_at": "2024-11-08T16:53:53.380306",
+    "billing_plan": "Standard"
+  },
+  {
+    "tenant_id": "9b45a5b9-f9cf-465c-a7a4-0b5c4dd25a35",
+    "name": "Innovate Systems 6",
+    "slug": "innovate-systems-6",
+    "status": "active",
+    "created_at": "2025-04-13T16:53:53.380306",
+    "billing_plan": "Premium"
+  },
+  {
+    "tenant_id": "e0aed8f4-82db-4950-be47-a41c4a89aa3c",
+    "name": "Enterprise Systems 7",
+    "slug": "enterprise-systems-7",
+    "status": "active",
+    "created_at": "2024-11-29T16:53:53.380306",
+    "billing_plan": "Free"
+  },
+  {
+    "tenant_id": "0278286d-ed5e-4630-9709-258e957ecb78",
+    "name": "Smart Analytics 8",
+    "slug": "smart-analytics-8",
+    "status": "active",
+    "created_at": "2025-03-25T16:53:53.380306",
+    "billing_plan": "Premium"
+  },
+  {
+    "tenant_id": "e50acb66-153a-4ab0-9b96-e740cbe88fce",
+    "name": "Innovate Systems 9",
+    "slug": "innovate-systems-9",
+    "status": "active",
+    "created_at": "2024-10-18T16:53:53.380306",
+    "billing_plan": "Free"
+  },
+  {
+    "tenant_id": "bb1bb759-2785-4842-8b87-cd21ea19c762",
+    "name": "Business Intelligence Co 10",
+    "slug": "business-intelligence-co-10",
+    "status": "inactive",
+    "created_at": "2024-09-18T16:53:53.380306",
+    "billing_plan": "Standard"
+  }
+]
